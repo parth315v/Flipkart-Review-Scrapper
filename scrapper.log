@@ -27,3 +27,30 @@ INFO:root:log my final result [{'Product': 'iphone12pro', 'Name': 'Kirti Yadav',
 INFO:werkzeug:172.18.0.2 - - [11/Jul/2023 23:38:35] "POST /review HTTP/1.1" 200 -
 INFO:werkzeug:172.18.0.2 - - [11/Jul/2023 23:38:35] "[33mGET /style.css HTTP/1.1[0m" 404 -
 INFO:werkzeug:172.18.0.2 - - [11/Jul/2023 23:38:35] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+INFO:werkzeug:[31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.1.33:5000
+INFO:werkzeug:[33mPress CTRL+C to quit[0m
+INFO:werkzeug:127.0.0.1 - - [17/Apr/2026 10:03:08] "GET /review HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [17/Apr/2026 10:03:08] "GET /static/css/main.css HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [17/Apr/2026 10:03:08] "GET /static/css/style.css HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [17/Apr/2026 10:03:09] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+INFO:root:HTTP Error 403: Forbidden
+INFO:werkzeug:127.0.0.1 - - [17/Apr/2026 10:03:19] "POST /review HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [17/Apr/2026 10:03:26] "GET /review HTTP/1.1" 200 -
+INFO:root:HTTP Error 403: Forbidden
+INFO:werkzeug:127.0.0.1 - - [17/Apr/2026 10:03:38] "POST /review HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [17/Apr/2026 10:03:41] "GET /review HTTP/1.1" 200 -
+INFO:root:HTTP Error 403: Forbidden
+INFO:werkzeug:127.0.0.1 - - [17/Apr/2026 10:04:13] "POST /review HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [17/Apr/2026 10:04:18] "GET /review HTTP/1.1" 200 -
+INFO:root:HTTP Error 403: Forbidden
+INFO:werkzeug:127.0.0.1 - - [17/Apr/2026 10:05:03] "POST /review HTTP/1.1" 200 -
+INFO:root:HTTP Error 403: Forbidden
+INFO:werkzeug:127.0.0.1 - - [17/Apr/2026 10:05:09] "POST /review HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [17/Apr/2026 10:05:48] "GET / HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [17/Apr/2026 10:05:48] "[36mGET /static/css/main.css HTTP/1.1[0m" 304 -
+INFO:werkzeug:127.0.0.1 - - [17/Apr/2026 10:05:48] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+INFO:root:HTTP Error 403: Forbidden
+INFO:werkzeug:127.0.0.1 - - [17/Apr/2026 10:06:59] "POST /review HTTP/1.1" 200 -
